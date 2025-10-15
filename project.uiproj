@@ -1,0 +1,6 @@
+{
+  "Name": "ExerciceNumero",
+  "ProjectType": "Process",
+  "Description": "Processus vierge",
+  "MainFile": "Main.xaml"
+}
